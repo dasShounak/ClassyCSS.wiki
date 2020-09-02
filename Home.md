@@ -13,8 +13,8 @@ Click [here](https://github.com/dasShounak/ClassyCSS/archive/master.zip) to get 
 
 ## Documentation
 * [Usage](https://github.com/dasShounak/ClassyCSS/wiki/Usage)
-  * [Import CSS]()
-  * [Customizing variables]()
+  * [Import CSS](https://github.com/dasShounak/ClassyCSS/wiki/Usage#import-css)
+  * [Customizing variables](https://github.com/dasShounak/ClassyCSS/wiki/Usage#customizing-variables)
 * [Reset]()
 * [Typography]()
 * [Display]()
