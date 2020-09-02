@@ -1,7 +1,3 @@
-## Usage
-
----
-
 ### Import CSS
 
 1. Copy the [classy.css]() file in your project directory.
