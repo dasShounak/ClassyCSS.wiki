@@ -1,0 +1,25 @@
+# ClassyCSS
+
+ClassyCSS is a free, open source CSS framework created to design webpages easily by using pre-defined html classes.
+
+## Installation
+#### NPM
+```sh
+npm install clsy
+```
+
+#### Download
+Click [here](https://github.com/dasShounak/ClassyCSS/archive/master.zip) to get the code.
+
+## Documentation
+* [Usage]()
+  * [Import CSS]()
+  * [Customizing variables]()
+* [Reset]()
+* [Typography]()
+* [Display]()
+  * [Overflow]()
+* [Spacing]()
+* [Position]()
+  * [Float]()
+* [Variables]()
