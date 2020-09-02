@@ -12,7 +12,7 @@ npm install clsy
 Click [here](https://github.com/dasShounak/ClassyCSS/archive/master.zip) to get the code.
 
 ## Documentation
-* [Usage]()
+* [Usage](https://github.com/dasShounak/ClassyCSS/wiki/Usage)
   * [Import CSS]()
   * [Customizing variables]()
 * [Reset]()
