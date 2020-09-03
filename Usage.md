@@ -1,6 +1,6 @@
 ### Import CSS
 
-1. Copy the [classy.css]() file in your project directory.
+1. Copy the [classy.css](https://github.com/dasShounak/ClassyCSS/blob/master/css/classy.css) file in your project directory.
 2. Create a new _screen.css_ file in the css directory.
 3. Import the _classy.css_ file into your _screen.css_ file.
    ```css
@@ -10,7 +10,7 @@
 
 ### Customizing variables
 
-1. Import the [classy.scss]() file into your _screen.scss_.
+1. Import the [classy.scss](https://github.com/dasShounak/ClassyCSS/blob/master/classy.scss) file into your _screen.scss_.
    ```scss
    @import "classy";
    ```
@@ -24,4 +24,4 @@
 
 3. It's that simple!
 
-_Refer [variables page]() for the list of all available variables_
+_Refer [variables page](https://github.com/dasShounak/ClassyCSS/wiki/Variables) for the list of all available variables_
