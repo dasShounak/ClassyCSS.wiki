@@ -1,7 +1,7 @@
 
 - [x] Usage
 - [x] Reset
-- [ ] Typography
+- [x] Typography
 - [ ] Display
 - [ ] Spacing
 - [ ] Position
