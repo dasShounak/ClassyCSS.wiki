@@ -1,10 +1,10 @@
-| Class           |   Display    |
-| --------------- | :----------: |
-| is-block        |    block     |
-| is-flex         |     flex     |
-| is-inline       |    inline    |
-| is-inline-block | inline-block |
-| is-inline-flex  | inline-flex  |
+| Class             |    Display     |
+| ----------------- | :------------: |
+| `is-block`        |    `block`     |
+| `is-flex`         |     `flex`     |
+| `is-inline`       |    `inline`    |
+| `is-inline-block` | `inline-block` |
+| `is-inline-flex`  | `inline-flex`  |
 
 ## Overflow
 
