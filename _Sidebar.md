@@ -4,6 +4,6 @@
 - [x] Reset
 - [x] Typography
 - [x] Display
-- [ ] Spacing
+- [x] Spacing
 - [ ] Position
 - [ ] Variables
