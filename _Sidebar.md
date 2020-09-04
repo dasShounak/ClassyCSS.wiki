@@ -2,7 +2,7 @@
 - [x] Usage
 - [x] Reset
 - [x] Typography
-- [ ] Display
+- [x] Display
 - [ ] Spacing
 - [ ] Position
 - [ ] Variables
